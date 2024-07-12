@@ -15,5 +15,5 @@
 ### FE
 
 - [FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-코드-컨벤션)
-- [FE 스타일링 상태 관리 도구 선택 및 이유](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-스타일링-상태-관리-도구-선택-및-이유)
+- [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
 
