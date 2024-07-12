@@ -17,6 +17,7 @@
    최소한의 API로 손 쉽게 상태 관리를 할수 있기 때문에, 별 다른 설정 없이 빠르게 시작할 수 있습니다. `tanstack-query`를 도입함으로써 전역 상태로 취급해야할 상태 값 자체가 많지 않다고 판단했습니다. 이 상황에서는 가벼운 전역 상태 라이브러리를 사용하는 것이 효율적이라고 판단했습니다.
 
 2. 방대한 커뮤니티  
-   `npm trends`를 통해 확인해보니 `Zustand`는 `Redux Toolkit`의 뒤를 이어서 상태 관리 라이브러리 점유율 순위 2위를 차지하고 있었습니다. 방대한 `Zustand` 커뮤니티를 이용하여 기능 추가 및 트러블슈팅 등에 필요한 정보를 손쉽게 찾아낼 수 있을 것이라 판단했습니다.
+   [npm trends](https://npmtrends.com/@reduxjs/toolkit-vs-jotai-vs-mobx-vs-zustand)를 통해 확인해본 결과, 2024년 6월 30일자로 `Zustand`는 `Redux Toolkit`을 넘어서서 전역 상태 관리 라이브러리 점유율 1위를 차지하였습니다.
+이렇게 방대한 `Zustand` 커뮤니티를 이용한다면 기능 추가 및 트러블슈팅 등에 필요한 정보를 손쉽게 찾아낼 수 있을 것이라 판단했습니다.
 <img src="https://dp71rnme1p14w.cloudfront.net/compressed_1720687947910--2024-07-11-5.52.25.png" width="400px" />
 
