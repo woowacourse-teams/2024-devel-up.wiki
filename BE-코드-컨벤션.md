@@ -1,21 +1,21 @@
 ### 클래스 가장 상단 한 줄 개행
     
-    ```java
-    public class User {
-    
-        private final Long id;
-        private final String username;
-    
-        public User(Long id, String username) {
-            this.id = id;
-            this.username = username;
-        }
-    
-        public String getUsername() {
-            return username;
-        }
+```java
+public class User {
+
+    private final Long id;
+    private final String username;
+
+    public User(Long id, String username) {
+        this.id = id;
+        this.username = username;
     }
-    ```
+
+    public String getUsername() {
+        return username;
+    }
+}
+```
     
 ### `final` 은 필드에만 사용한다.
 ### 매개변수가 넘어가지 않으면 내려 쓰지 않는다.(`구름 컨벤션`)
