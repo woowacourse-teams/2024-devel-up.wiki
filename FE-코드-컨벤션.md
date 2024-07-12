@@ -104,7 +104,7 @@ const deleteComment = () => {};
 ### 13. 타입만을 import 할때는 type only import를 한다.
 
 ```ts
-import type { ExampleData } from "@types/types";
+import type { ExampleData } from '@types/types';
 ```
 
 ### 14. 컴포넌트를 export 할때는 default export를 사용한다.
@@ -120,6 +120,12 @@ import * as S from './Component.styled'
 ```
 
 ### 16. 단일 스타일이더라도 무조건 별도의 파일로 분리한다.
+
+```
+┣ ┗ Component
+┣   ┗ Component.tsx
+┣   ┗ Component.styled.ts
+```
 
 ### 15. 함수나 스타일링 파일, 상수 등 필요한 값들을 export 할때는 named export를 한다.
 
@@ -172,9 +178,41 @@ export const addNumber = (a: number, b: number): number => {
 
 ### 19. 테스트 폴더는 `__tests__`이고 관련 폴더 내부에 접근성 높게 위치한다.
 
+```
+┣  Component
+┣   ┗ __tests__
+┣   ┗ index.tsx
+┣   ┗ Component.styled.ts
+┣  OtherComoonent
+┣   ┗ __tests__
+┣   ┗ index.tsx
+┣   ┗ OtherComponent.styled.ts
+```
+
 ### 20. 최상단의 폴더명은 무조건 복수형으로 한다.
 
+```
+src
+┣ folders
+┣ anotherFolders
+...
+```
+
+
 ### 21. 객체 타입인 경우에는 interface를 사용한다.
+
+```ts
+interface PersonData {
+  name: string;
+  age: number;
+  address: string;
+}
+
+export default function Person({ name, age, address }: PersonData) {}
+```
+
+
+
 
 ## - 폴더구조
 
