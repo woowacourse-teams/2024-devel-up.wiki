@@ -14,6 +14,5 @@
 
 ### FE
 
-- [FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-코드-컨벤션)
 - [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
-
+- [FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-코드-컨벤션)
