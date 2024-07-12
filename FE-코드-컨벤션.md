@@ -77,7 +77,7 @@ const onMissionLevelValue = () => {};
 ### 10. `children`으로 감싸는 Wrapper 컴포넌트의 children 타입은 PropsWithChildren으로 통일한다.
 
 ```tsx
-import { PropsWithChildren } from "react";
+import { PropsWithChildren } from 'react';
 
 export default function Wrapper({ children }: PropsWithChildren) {
   return <div>{children}</div>;
@@ -116,7 +116,7 @@ export default function Component() {}
 ### 15. 스타일 컴포넌트를 import 할때는 무조건 `* as S` 로 통일한다.
 
 ```
-import * as S from './Component.styled'
+import * as S from './Component.styled';
 ```
 
 ### 16. 단일 스타일이더라도 무조건 별도의 파일로 분리한다.
