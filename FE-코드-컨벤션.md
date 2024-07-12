@@ -200,8 +200,8 @@ export const addNumber = (a: number, b: number): number => {
 
 ```
 src
-┣ folders
-┣ anotherFolders
+┣ folderNames
+┣ otherFolderNames
 ...
 ```
 
