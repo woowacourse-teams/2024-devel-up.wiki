@@ -64,14 +64,21 @@ const useRange = ({ min, max }: UseRangeParams) => {};
 
 ### 8. 이벤트 핸들러명은 `handle` 접두사를 가진다.
 
-```ts
+```tsx
 const handleMissionLevelValue = () => {};
 ```
 
 ### 9. 이벤트 핸들러를 Props로 전달할때는 `on` 접두사를 가진다.
 
-```ts
-const onMissionLevelValue = () => {};
+```tsx
+export default function Component() {
+  const handleMissionLevelValue = () => {
+    // ...
+  };
+
+  return <OtherComponent onHandleMissionLevelValue={handleMissionLevelValue} />;
+}
+
 ```
 
 ### 10. `children`으로 감싸는 Wrapper 컴포넌트의 children 타입은 PropsWithChildren으로 통일한다.
@@ -115,7 +122,7 @@ export default function Component() {}
 
 ### 15. 스타일 컴포넌트를 import 할때는 무조건 `* as S` 로 통일한다.
 
-```
+```tsx
 import * as S from './Component.styled';
 ```
 
