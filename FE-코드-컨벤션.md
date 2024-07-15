@@ -129,8 +129,8 @@ import * as S from './Component.styled';
 ### 16. 단일 스타일이더라도 무조건 별도의 파일로 분리한다.
 
 ```
-┣ ┗ Component
-┣   ┗ Component.tsx
+┣ ┗ component
+┣   ┗ index.tsx
 ┣   ┗ Component.styled.ts
 ```
 
@@ -186,11 +186,11 @@ export const addNumber = (a: number, b: number): number => {
 ### 19. 테스트 폴더는 `__tests__`이고 관련 폴더 내부에 접근성 높게 위치한다.
 
 ```
-┣  Component
+┣  component
 ┣   ┗ __tests__
 ┣   ┗ index.tsx
 ┣   ┗ Component.styled.ts
-┣  OtherComoonent
+┣  otherComonent
 ┣   ┗ __tests__
 ┣   ┗ index.tsx
 ┣   ┗ OtherComponent.styled.ts
@@ -229,7 +229,7 @@ src
 ┣ assets
 ┣ components
 ┃ ┗ common
-┣ ┗ Header
+┣ ┗ header
 ┣   ┗ __tests__
 ┣   ┗ index.tsx
 ┣   ┗ Header.styled.ts
