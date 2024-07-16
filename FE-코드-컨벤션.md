@@ -84,7 +84,7 @@ export default function Component() {
 ### 10. `children`으로 감싸는 Wrapper 컴포넌트의 children 타입은 PropsWithChildren으로 통일한다.
 
 ```tsx
-import { PropsWithChildren } from 'react';
+import type { PropsWithChildren } from 'react';
 
 export default function Wrapper({ children }: PropsWithChildren) {
   return <div>{children}</div>;
@@ -101,12 +101,14 @@ const deleteComment = () => {};
 
 ### 12. 컴포넌트명 스타일링 네이밍
 
-| 컴포넌트 명 | 설명                                        |
+| 네이밍 | 설명                                        |
 | ----------- | ------------------------------------------- |
 | `Container` | 컴포넌트의 최상단                           |
 | `Wrapper`   | 여러 개의 요소든 단일 요소든 감싸줘야 할 때 |
 | `List`      | `ul`, `ol` 태그를 사용할 때 권장            |
 | `Item`      | `li` 태그, 반복되는 요소를 사용할 때 권장   |
+
+각 항목은 `Component명` + `네이밍` 으로 조합한다.
 
 ### 13. 타입만을 import 할때는 type only import를 한다.
 
