@@ -7,6 +7,9 @@
 - [나 사용설명서](https://github.com/woowacourse-teams/2024-devel-up/wiki/나-사용설명서)
 - [서비스 타겟 환경 및 브라우저 지원 범위](https://github.com/woowacourse-teams/2024-devel-up/wiki/서비스-타겟-환경-및-브라우저-지원-범위)
 
+### 공통
+- [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+
 ### BE
 
 - [BE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-기술-문서)
@@ -16,6 +19,3 @@
 
 - [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
 - [FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-코드-컨벤션)
-
-### 공통
-- [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
