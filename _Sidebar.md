@@ -15,6 +15,7 @@
 - [BE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-기술-문서)
 - [BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-코드-컨벤션)
 - [BE API 명세서](https://develup.robinjoon.xyz/api-docs)
+- [ERD](https://github.com/woowacourse-teams/2024-devel-up/wiki/ERD)
 
 ### FE
 
