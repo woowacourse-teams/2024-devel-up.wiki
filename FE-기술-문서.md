@@ -25,8 +25,6 @@
 
 # 서버 상태 도구 : tanstack-query
 
-# 왜 tanstack-query를 선택했는가?
-
 `tanstack-query`는 대표적으로 리액트에서 `서버상태`를 다룰때 사용하는 라이브러리입니다.
 
 서버상태를 관리할 수 있는 대표적인 라이브러리들은 `RTK Query`나 `SWR` 등이 있습니다.
