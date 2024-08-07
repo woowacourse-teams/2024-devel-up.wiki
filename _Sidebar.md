@@ -6,6 +6,7 @@
 - [그라운드룰](https://github.com/woowacourse-teams/2024-devel-up/wiki/그라운드-룰)
 - [나 사용설명서](https://github.com/woowacourse-teams/2024-devel-up/wiki/나-사용설명서)
 - [서비스 타겟 환경 및 브라우저 지원 범위](https://github.com/woowacourse-teams/2024-devel-up/wiki/서비스-타겟-환경-및-브라우저-지원-범위)
+- [데벨업 소개서](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EB%8D%B0%EB%B2%A8%EC%97%85-%EC%86%8C%EA%B0%9C%EC%84%9C)
 
 ### 공통
 - [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
