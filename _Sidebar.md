@@ -10,6 +10,7 @@
 
 ### 공통
 - [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [CI / CD](https://github.com/woowacourse-teams/2024-devel-up/wiki/CI---CD-%EB%AC%B8%EC%84%9C)
 
 ### BE
 
