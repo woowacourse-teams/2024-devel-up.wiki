@@ -14,7 +14,7 @@
 
 ### BE
 
-- [BE 사용 기술 스택 및 선택 이유](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-기술-문서)
+- [BE 사용 기술 스택 및 선택 이유](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
 - [BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-코드-컨벤션)
 - [BE API 명세서](https://develup.robinjoon.xyz/api-docs)
 - [BE ERD](https://github.com/woowacourse-teams/2024-devel-up/wiki/ERD)
