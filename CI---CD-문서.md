@@ -1,4 +1,4 @@
-# CI
+# FE/BE CI
 ## 플로우 다이어그램
 ![image (1)](https://github.com/user-attachments/assets/ff88fda8-2a53-4cc3-bf13-4ba4733765a9)
 ## 플로우 설명
@@ -17,12 +17,10 @@
       5. npm test
 3. 2단계의 실행 결과를 슬랙으로 알려준다.
 
-# CD
+# BE CD
 ## 플로우 다이어그램
 ![image](https://github.com/user-attachments/assets/afd9a499-5c8b-4d2d-8b11-1289cfbe3234)
 ## 플로우 설명
-현재 백엔드만 CD 작업이 수행된다.
-
 1. main에 `/backend/**` 에 속한 파일이 변경되는 커밋이 PUSH된 경우 작업을 수행한다.
 2. 빌드 및 아티팩트 업로드 작업을 수행한다.
     - 아래 순서로 작업을 수행한다.
