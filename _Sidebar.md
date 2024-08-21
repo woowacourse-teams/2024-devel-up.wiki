@@ -19,6 +19,7 @@
 - [BE API 명세서](https://develup.robinjoon.xyz/api-docs)
 - [BE ERD](https://github.com/woowacourse-teams/2024-devel-up/wiki/ERD)
 - [BE 서버 모니터링 및 로깅](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EB%A1%9C%EA%B9%85)
+- [BE 인프라](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-%EC%9D%B8%ED%94%84%EB%9D%BC)
 ### FE
 
 - [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
