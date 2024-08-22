@@ -25,4 +25,4 @@
 - [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
 - [FE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-코드-컨벤션)
 - [FE 테스트 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
-- [FE 시맨틱 버저닝]()
+- [FE 시맨틱 버저닝](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-%EC%8B%9C%EB%A7%A8%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D)
