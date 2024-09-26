@@ -16,7 +16,7 @@
 
 - [BE 사용 기술 스택 및 선택 이유](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
 - [BE 코드 컨벤션](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-코드-컨벤션)
-- [BE API 명세서](https://dev.devel-up.co.kr)
+- [BE API 명세서](https://dev.api.devel-up.co.kr/swagger-ui/index.html)
 - [BE ERD](https://github.com/woowacourse-teams/2024-devel-up/wiki/ERD)
 - [BE 서버 모니터링 및 로깅](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EB%A1%9C%EA%B9%85)
 - [BE 인프라](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-%EC%9D%B8%ED%94%84%EB%9D%BC)
