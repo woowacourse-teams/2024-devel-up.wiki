@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/d4f1dc85-c9fc-4503-90ee-bd6094ca8936)
+![인프라 구조도 - 운영 서버](https://github.com/user-attachments/assets/bec41b88-641d-42fe-aa15-89f5a14f8463)
