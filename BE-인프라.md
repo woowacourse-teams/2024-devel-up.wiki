@@ -1,1 +1,1 @@
-![인프라 구조도 - 운영 서버](https://github.com/user-attachments/assets/bec41b88-641d-42fe-aa15-89f5a14f8463)
+![인프라 구조도](https://github.com/user-attachments/assets/cecfee33-5b13-4f2c-ace3-d9e6acdc7a62)
