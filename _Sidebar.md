@@ -11,6 +11,7 @@
 ### 공통
 - [서비스 아키텍처](https://github.com/woowacourse-teams/2024-devel-up/wiki/DEVEL-UP-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [CI / CD 파이프라인](https://github.com/woowacourse-teams/2024-devel-up/wiki/CI---CD-%EB%AC%B8%EC%84%9C)
+- [기술 스택](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [깃 브랜치 전략](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 ### BE
