@@ -1,39 +1,8 @@
-# FE/BE CI
+# BE CI / CD
 ## 플로우 다이어그램
-![image (1)](https://github.com/user-attachments/assets/ff88fda8-2a53-4cc3-bf13-4ba4733765a9)
-## 플로우 설명
-1. main 브랜치를 타겟으로 하는 **PR이 `open`, `reopen`, `추가 커밋이 push` 될 때 마다** CI 작업을 수행한다.
-2. `/backend/**` 에 속한 파일이 변경되었는지,`/frontend/**`에 속한 파일이 변경되었는지 체크한다.
-    - `/backend/**`에 속한 파일이 변경된 경우
-      1. PR의 마지막 커밋으로 체크아웃
-      2. 자바 설정
-      3. 그레이들 설정
-      4. 그레이들 테스트
-    - `/frontend/**`에 속한 파일이 변경된 경우
-      1. PR의 마지막 커밋으로 체크아웃
-      2. npm 설정
-      3. npm lint
-      4. npm build
-      5. npm test
-3. 2단계의 실행 결과를 슬랙으로 알려준다.
+<img width="3680" alt="back-cicd" src="https://github.com/user-attachments/assets/dd18233c-0643-4eb8-9604-92dbc9226094">
 
-# BE CD
+# FE CI / CD
 ## 플로우 다이어그램
-![image](https://github.com/user-attachments/assets/afd9a499-5c8b-4d2d-8b11-1289cfbe3234)
-## 플로우 설명
-1. main에 `/backend/**` 에 속한 파일이 변경되는 커밋이 PUSH된 경우 작업을 수행한다.
-2. 빌드 및 아티팩트 업로드 작업을 수행한다.
-    - 아래 순서로 작업을 수행한다.
-      1. 마지막 커밋으로 체크아웃
-      2. 자바 설정
-      3. 그레이들 설정
-      4. 그레이들 빌드
-      5. 아티팩트 업로드
-    - 위 작업이 실패한 경우 슬랙으로 빌드 실패 알림을 보낸다.
-3. 아티팩트 다운로드 및 어플리케이션 재시작 작업을 수행한다.
-    - 아래 순서로 작업을 수행한다.
-      1. 아티팩트 다운로드
-      2. 기존 어플리케이션 중지
-      3. 새 어플리케이션 실행
-    - 위 작업이 실패한 경우 슬랙으로 배포 실패 알림을 보낸다.
-4. 슬랙으로 배포 성공 알림을 보낸다.
+<img width="3312" alt="front-cicd" src="https://github.com/user-attachments/assets/03a13e7b-e5bc-4408-82dd-f41547864705">
+
