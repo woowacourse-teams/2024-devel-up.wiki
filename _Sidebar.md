@@ -23,6 +23,8 @@
 - [BE 서버 모니터링 및 로깅](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%B0%8F-%EB%A1%9C%EA%B9%85)
 - [BE 인프라](https://github.com/woowacourse-teams/2024-devel-up/wiki/BE-%EC%9D%B8%ED%94%84%EB%9D%BC)
 - [사용자가 늘어났을 때 발생 가능한 문제와 개선 방향](https://github.com/woowacourse-teams/2024-devel-up/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EA%B0%80-%EB%8A%98%EC%96%B4%EB%82%AC%EC%9D%84-%EB%95%8C-%EB%B0%9C%EC%83%9D-%EA%B0%80%EB%8A%A5%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%EA%B0%9C%EC%84%A0-%EB%B0%A9%ED%96%A5)
+- [TPS 설정 및 Hikari CP 커넥션 풀, 톰캣 설정](https://github.com/woowacourse-teams/2024-devel-up/wiki/TPS-%EC%84%A4%EC%A0%95-%EB%B0%8F-Hikari-CP-%EC%BB%A4%EB%84%A5%EC%85%98-%ED%92%80,-%ED%86%B0%EC%BA%A3-%EC%84%A4%EC%A0%95)
+
 ### FE
 
 - [FE 기술 문서](https://github.com/woowacourse-teams/2024-devel-up/wiki/FE-기술-문서)
