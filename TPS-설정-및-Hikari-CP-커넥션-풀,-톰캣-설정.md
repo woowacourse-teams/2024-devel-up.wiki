@@ -10,6 +10,8 @@ Hikari CP 커넥션 풀과 톰캣 관련 설정을 조정한 후, 새로운 WAS 
 <br />
 <br />
 
+- TPS 측정 결과
+
 | Hikari CP | 톰캣  <br>threads  <br>max | 톰캣  <br>max  <br>connections | 톰캣  <br>accept count | TPS  | 최대 TPS |
 | --------- | ------------------------ | ---------------------------- | -------------------- | ---- | ------ |
 | 1         | default                  | default                      | default              | 31.2 | 33     |
